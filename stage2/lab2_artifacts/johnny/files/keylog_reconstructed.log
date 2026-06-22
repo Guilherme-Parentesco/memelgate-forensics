@@ -1,0 +1,39 @@
+# 1. remove things interactively (attempts & autocompletes)
+rm -rf HideFiles/
+rm .gitkeep
+deactivate
+
+# 2. open keepassxc (background)
+keepassxc &
+
+# 3. open project in editor
+code ~/Documents/ZYRA
+
+# 4. git actions (add/commit/push)
+git add --all
+git commit -m "finally finished"
+git push
+
+# 5. fix origin username / git user correction (author typed and corrected)
+# (no explicit command; shows they corrected "MuskyBoi" spelling in editor or commit)
+
+# 6. enter scripts dir, make deploy executable and run it
+cd ~/scripts/
+chmod +x deploy.sh
+./deploy.sh
+
+# 7. irc / irssi connect (backgrounded)
+irssi &
+# then within irssi: /connect irc.freenode.net
+# and: /join #thebasement
+
+# 8. message(s) typed in IRC (not commands):
+# "Cat, All is ready!" etc.  (chat text, not shell)
+
+# 9. go back up and install secure-delete
+cd ~/Documents/
+sudo apt install secure-delete
+
+# 10. securely delete files
+srm -r *
+srm zyra.zip

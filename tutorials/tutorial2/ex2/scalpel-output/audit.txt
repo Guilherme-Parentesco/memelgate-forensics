@@ -1,0 +1,19 @@
+
+Scalpel version 1.60 audit file
+Started at Thu Sep 25 10:06:20 2025
+Command line:
+scalpel man 
+
+Output directory: /home/tomas/Desktop/csf/tutorial2/ex2/scalpel-output
+Configuration file: /etc/scalpel/scalpel.conf
+
+Opening target "/home/tomas/Desktop/csf/tutorial2/ex2/man"
+
+The following files were carved:
+File		  Start			Chop		Length		Extracted From
+Scalpel was unable to open the image file: man
+Skipping...
+
+
+
+Completed at Thu Sep 25 10:06:20 2025

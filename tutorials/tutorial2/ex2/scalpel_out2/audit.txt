@@ -1,0 +1,24 @@
+
+Scalpel version 1.60 audit file
+Started at Thu Sep 25 10:17:51 2025
+Command line:
+scalpel -c /etc/scalpel/scalpel.conf -o scalpel_out2 -O home.blkls 
+
+Output directory: /home/tomas/Desktop/csf/tutorial2/ex2/scalpel_out2
+Configuration file: /etc/scalpel/scalpel.conf
+
+Opening target "/home/tomas/Desktop/csf/tutorial2/ex2/home.blkls"
+
+The following files were carved:
+File		  Start			Chop		Length		Extracted From
+00000007.bmp      6294528		YES          300000		home.blkls
+00000006.jpg      6586930		NO          3717111		home.blkls
+00000005.jpg      6586368		NO          3717673		home.blkls
+00000004.jpg      6278144		NO          4025897		home.blkls
+00000003.jpg      6249472		NO          4054569		home.blkls
+00000002.jpg      6129070		NO          4174971		home.blkls
+00000001.jpg      6128640		NO          4175401		home.blkls
+00000000.gif      6223872		NO            25279		home.blkls
+
+
+Completed at Thu Sep 25 10:17:54 2025
